@@ -1,0 +1,17 @@
+[17:24:34] (System): Teja_09 joined the chat
+[17:25:10] (System): manasa joined the chat
+[17:25:59] (Teja_09 → Public): /hi evoizcjrin.f
+[17:26:20] (Teja_09 → Public): hello
+[17:26:32] (manasa → Public): hi vefk.z
+[17:27:30] (Teja_09 → Public): /hi manasa
+[17:27:42] (Teja_09 → Public): cjbkz
+[17:27:44] [Typing] Teja_09 is typing...
+[17:27:49] (manasa → Public): crew
+[17:27:59] (Teja_09 → Public): trsf
+[17:29:00] (System): sathi joined the chat
+[17:29:11] (Teja_09 → Public): /hello/ hi 
+[17:29:17] (Teja_09 → Public): /hii sathi
+[17:30:05] (Teja_09 → sathi): hiiiiiiiiiiiiiii
+[17:37:37] (Teja_09 → File): File request: largest.txt to manasa
+[17:37:37] (Teja_09 → File): File sent: largest.txt to manasa
+[17:37:42] (manasa → Public): y
